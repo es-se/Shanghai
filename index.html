@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>上海 - Mahjong Solitaire</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="title-wrap">
+        <h1>上海</h1>
+        <p class="subtitle">同じ牌を2枚ずつ消していく麻雀ソリティアです。</p>
+      </div>
+      <div class="controls">
+        <button id="newGameBtn" type="button">新しいゲーム</button>
+        <button id="shuffleBtn" type="button">シャッフル</button>
+        <button id="hintBtn" type="button">ヒント</button>
+      </div>
+    </header>
+
+    <section class="status-panel">
+      <div class="status-card"><span class="label">残り牌</span><strong id="remainingCount">0</strong></div>
+      <div class="status-card"><span class="label">手数</span><strong id="moveCount">0</strong></div>
+      <div class="status-card"><span class="label">時間</span><strong id="timer">00:00</strong></div>
+      <div class="status-card wide"><span class="label">メッセージ</span><strong id="message">準備中です…</strong></div>
+    </section>
+
+    <main class="board-shell">
+      <div class="board-toolbar">
+        <span>📱 スマホでは盤面を横スクロールできます</span>
+        <button id="fitBtn" type="button" class="ghost">画面に合わせる</button>
+      </div>
+      <div id="boardViewport" class="board-viewport">
+        <div id="boardScale" class="board-scale">
+          <div id="board" class="board" aria-label="Shanghai game board"></div>
+        </div>
+      </div>
+    </main>
+
+    <section class="help-panel">
+      <h2>ルール</h2>
+      <ul>
+        <li>同じ種類の牌を2枚選ぶと消せます。</li>
+        <li>上に牌がなく、左右どちらか一方が空いている牌だけ選べます。</li>
+        <li>行き詰まったらシャッフルやヒントを使えます。</li>
+      </ul>
+    </section>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
